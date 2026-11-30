@@ -1,6 +1,6 @@
-# tinwright.github.io
+# https://tinwright.dev
 
-The [tinwright](https://github.com/tinwright) site, at https://tinwright.github.io: the gallery of
+The [tinwright](https://github.com/tinwright) site, at [https://tinwright.dev](https://tinwright.dev): the gallery of
 every workshop, and each workshop's own pages under it (`/ai-apprentice/`, `/cli-toolroll/`...), in
 English, French and Spanish.
 
