@@ -1044,7 +1044,7 @@ const STYLES = `
       .facts dt:first-child { margin-top: 0; }
       .facts dd { margin: 4px 0 0; color: var(--muted); }
       .facts .command { background: var(--bg); }
-      .facts .copy-small { background: var(--surface); }
+      .facts .copy-small:not([data-state='copied']) { background: var(--surface); }
       .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
       .chips code { font-size: 0.78rem; background: var(--bg); }
       .about > p { max-width: 68ch; margin: 0 0 16px; color: var(--muted); }
